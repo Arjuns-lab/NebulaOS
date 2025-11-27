@@ -1,0 +1,8 @@
+{
+  "name": "NebulaOS",
+  "description": "A cloud-native web desktop environment featuring instant AI-powered apps.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
